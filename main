@@ -1,0 +1,44 @@
+quiz = [
+    {
+        "question": "In The Conjuring (2013), what is the name of the witch who cursed the Perron family?",
+        "options": ["A. Valak", "B. Bathsaheba", "C. Lorain", "D. Annabelle"],
+        "answer": "B"
+    },
+    {
+        "question": "What is the real-life profession of Ed and Lorraine Warren?",
+        "options": ["A. Ghost Hunters", "B.Exorcists ", "C. Mediums ", "D. Paranormal Investigators"],
+        "answer": "D"
+    },
+    {
+        "question": "In The Nun (2018), the demon Valak takes the form of a nun. Where is the abbey located?",
+        "options": ["A. Romania", "B.France ", "C.England ", "D.Spain"],
+        "answer": "C"
+    },
+    {
+        "question": "Which cursed object from the Warren’s Occult Museum inspired its own spin-off series?",
+        "options": ["A. Music Box", "B. Crooked Man Toy", "C. Annabelle Doll", "D. The Mirror"],
+        "answer": "C"
+    },
+    {
+        "question": "In The Conjuring 2, where does the haunting of the Hodgson family take place?",
+        "options": ["A. London", "B. New York", "C. Paris", "D. Rome"],
+        "answer": "A"
+    }
+]
+
+score = 0
+
+for i,q in enumerate(quiz,1):
+    print(f"Q{i}: {q['question']}")
+    for option in q["options"]:
+        print(option)
+    answer = input("Your answer : ").upper()
+
+    if answer == q["answer"]:
+        print("Correct!")
+        score += 1
+        print(f"Your current score:{score}/{5} ")
+    else:
+        print(f" Wrong! Correct answer is {q['answer']}.\n")
+
+print(f"Your Final Score: {score}/{5}")
